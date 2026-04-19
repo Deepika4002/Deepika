@@ -6,7 +6,7 @@
 - 📊 Experienced in *Advanced Excel, Tally, Busy, MS Office*   
 - 🎯 Goal: To become a *skilled Data Analyst* contributing to business growth
 ## Skills  
-- 💻 Tools: MS Office, Advanced Excel, Tally, Busy  
+- 💻 Tools: MS Office, Advanced Excel, PowerBi, SQL, Tally, Busy
 - 🎨 Design: Photoshop, InDesign, CorelDraw  
 - 🌐 Web: HTML, CSS, JavaScript
 ## Connect with Me  
